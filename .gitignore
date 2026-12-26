@@ -1,0 +1,19 @@
+
+# IDE files
+.idea/
+**/.idea/
+
+# Java generated files
+**/target/
+
+# React generated files
+**/node_modules/
+**/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log

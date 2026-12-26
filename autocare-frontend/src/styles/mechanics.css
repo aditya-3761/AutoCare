@@ -1,0 +1,698 @@
+
+.mechanics-page {
+  width: 100%;
+  color: #172033;
+}
+
+.mechanics-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.mechanics-eyebrow {
+  color: #2864e8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.mechanics-heading h1 {
+  font-size: 27px;
+  margin: 7px 0;
+  font-weight: 750;
+}
+
+.mechanics-heading p {
+  color: #788397;
+  margin: 0;
+  font-size: 13px;
+}
+
+.mechanic-primary-btn,
+.mechanic-secondary-btn,
+.mechanic-danger-btn {
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.mechanic-primary-btn {
+  color: white;
+  background: #2864e8;
+}
+
+.mechanic-primary-btn:hover {
+  background: #174ecb;
+  transform: translateY(-1px);
+}
+
+.mechanic-primary-btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.mechanic-secondary-btn {
+  color: #34445e;
+  background: #f0f3f8;
+}
+
+.mechanic-secondary-btn:hover {
+  background: #e2e9f4;
+}
+
+.mechanic-danger-btn {
+  color: #c03939;
+  background: #fff0f0;
+}
+
+.mechanic-danger-btn:hover {
+  background: #ffe0e0;
+}
+
+.mechanic-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.mechanic-stat-card {
+  padding: 19px;
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(25, 45, 80, .035);
+}
+
+.mechanic-stat-card span,
+.mechanic-stat-card small {
+  display: block;
+  color: #8490a3;
+  font-size: 12px;
+}
+
+.mechanic-stat-card strong {
+  display: block;
+  font-size: 29px;
+  margin: 9px 0 3px;
+  color: #1c2940;
+}
+
+.mechanic-stat-card.available strong {
+  color: #169b68;
+}
+
+.mechanic-stat-card.busy strong {
+  color: #d58b20;
+}
+
+.mechanic-stat-card.inactive strong {
+  color: #bd5252;
+}
+
+.mechanics-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 180px 210px;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.mechanics-toolbar input,
+.mechanics-toolbar select,
+.mechanic-modal input:not([type="checkbox"]) {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #e1e6ef;
+  border-radius: 9px;
+  background: white;
+  color: #27364e;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.mechanics-toolbar input:focus,
+.mechanics-toolbar select:focus,
+.mechanic-modal input:focus {
+  border-color: #2864e8;
+  box-shadow: 0 0 0 3px rgba(40, 100, 232, .09);
+}
+
+.mechanics-results {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 13px;
+  font-size: 13px;
+}
+
+.mechanics-results span {
+  color: #8490a3;
+  font-size: 12px;
+}
+
+.mechanic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mechanic-card {
+  padding: 18px;
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 13px;
+  box-shadow: 0 3px 13px rgba(25, 45, 80, .035);
+  transition: .2s ease;
+  min-width: 0;
+}
+
+.mechanic-card:hover {
+  border-color: #cbd9f3;
+  box-shadow: 0 8px 22px rgba(25, 45, 80, .075);
+  transform: translateY(-2px);
+}
+
+.mechanic-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.mechanic-avatar {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #eaf0ff;
+  color: #2864e8;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.mechanic-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.mechanic-identity h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.mechanic-identity span {
+  color: #8792a4;
+  font-size: 11px;
+}
+
+.mechanic-status {
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.mechanic-status.available {
+  color: #168354;
+  background: #e8f8ef;
+}
+
+.mechanic-status.busy {
+  color: #a56b12;
+  background: #fff4dc;
+}
+
+.mechanic-status.inactive {
+  color: #ad4141;
+  background: #ffeded;
+}
+
+.mechanic-details {
+  display: grid;
+  gap: 12px;
+  margin: 19px 0;
+  padding: 15px 0;
+  border-top: 1px solid #edf0f5;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.mechanic-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0;
+  font-size: 11px;
+}
+
+.mechanic-details p span {
+  color: #8490a3;
+  flex-shrink: 0;
+}
+
+.mechanic-details p strong {
+  color: #34445e;
+  font-weight: 650;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.mechanic-details .account-yes {
+  color: #169b68;
+}
+
+.mechanic-details .account-no {
+  color: #c18122;
+}
+
+.mechanic-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.mechanic-card-actions button {
+  flex: 1;
+  min-width: 95px;
+  padding: 9px 10px;
+}
+
+.mechanics-empty {
+  padding: 50px 20px;
+  text-align: center;
+  background: white;
+  border: 1px dashed #dce3ed;
+  border-radius: 13px;
+  color: #7c8799;
+  font-size: 13px;
+}
+
+.mechanics-empty h3 {
+  color: #26364e;
+  margin: 0 0 8px;
+}
+
+.mechanics-empty p {
+  margin: 0;
+}
+
+.mechanic-notice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  border-radius: 9px;
+  margin-bottom: 17px;
+  font-size: 12px;
+}
+
+.mechanic-notice.success {
+  color: #16764d;
+  background: #eaf8ef;
+}
+
+.mechanic-notice.error {
+  color: #b33e3e;
+  background: #fff0f0;
+}
+
+.mechanic-notice button {
+  border: 0;
+  background: transparent;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.mechanic-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(17, 29, 49, .55);
+  overflow-y: auto;
+}
+
+.mechanic-modal {
+  width: min(100%, 480px);
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 24px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, .2);
+}
+
+.mechanic-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.mechanic-modal-heading h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.mechanic-modal-heading p {
+  margin: 0;
+  color: #8792a4;
+  font-size: 12px;
+}
+
+.mechanic-modal-heading > button {
+  border: 0;
+  background: #f0f3f8;
+  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.mechanic-modal > label {
+  display: block;
+  margin: 13px 0;
+  color: #44516a;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.mechanic-modal > label input {
+  display: block;
+  margin-top: 7px;
+}
+
+.mechanic-modal .mechanic-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 500;
+}
+
+.mechanic-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+@media (max-width: 900px) {
+  .mechanic-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mechanic-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .mechanics-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mechanics-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .mechanic-card-top {
+    flex-wrap: wrap;
+  }
+
+  .mechanic-status {
+    margin-left: auto;
+  }
+
+  .mechanic-card-actions button {
+    flex-basis: 100%;
+  }
+
+  .mechanic-details p {
+    flex-wrap: wrap;
+  }
+
+/* ==========================================
+   MECHANIC WORKLOAD OVERVIEW
+========================================== */
+
+.mechanic-workload {
+  margin: 17px 0;
+  padding: 15px;
+  background: #f8faff;
+  border: 1px solid #e8edf6;
+  border-radius: 11px;
+}
+
+.mechanic-workload-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.mechanic-workload-heading h4 {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: #26364e;
+}
+
+.mechanic-workload-heading span {
+  color: #8792a4;
+  font-size: 10px;
+}
+
+.mechanic-workload-heading .workload-total {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #eaf0ff;
+  color: #2864e8;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.workload-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+}
+
+.workload-metrics > div {
+  padding: 11px 5px;
+  text-align: center;
+  background: white;
+  border: 1px solid #edf0f5;
+  border-radius: 8px;
+}
+
+.workload-metrics strong {
+  display: block;
+  font-size: 19px;
+  color: #26364e;
+}
+
+.workload-metrics span {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  color: #8792a4;
+}
+
+.workload-progress {
+  height: 6px;
+  margin: 14px 0 6px;
+  overflow: hidden;
+  background: #e7ebf3;
+  border-radius: 10px;
+}
+
+.workload-progress span {
+  display: block;
+  height: 100%;
+  background: #20a675;
+  border-radius: inherit;
+  transition: width .3s ease;
+}
+
+.workload-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  color: #8792a4;
+}
+
+.workload-progress-label strong {
+  color: #168354;
+}
+
+.workload-details {
+  border-top: 1px solid #e8edf4;
+  padding-top: 11px;
+  margin-top: 12px;
+}
+
+.workload-details summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+  color: #2864e8;
+  list-style: none;
+}
+
+.workload-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.workload-details summary::after {
+  content: "⌄";
+  margin-left: 5px;
+  font-size: 16px;
+}
+
+.workload-details[open] summary::after {
+  content: "⌃";
+}
+
+.workload-details summary .workload-count {
+  margin-left: auto;
+  padding: 3px 8px;
+  background: #eaf0ff;
+  border-radius: 20px;
+}
+
+.workload-job-list {
+  display: grid;
+  gap: 9px;
+  margin-top: 12px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.workload-job {
+  padding: 12px;
+  background: white;
+  border: 1px solid #e8edf4;
+  border-radius: 9px;
+}
+
+.workload-job-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.workload-job-top strong {
+  color: #26364e;
+  font-size: 11px;
+}
+
+.workload-job p {
+  margin: 8px 0;
+  color: #65738a;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.workload-job p strong {
+  color: #34445e;
+}
+
+.workload-job-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 9px;
+  margin-top: 9px;
+  border-top: 1px solid #edf0f5;
+  color: #8994a5;
+  font-size: 10px;
+}
+
+.workload-job-status {
+  padding: 5px 8px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 750;
+  background: #edf0f5;
+  color: #65738a;
+  text-transform: capitalize;
+}
+
+.workload-job-status.confirmed {
+  background: #fff4dc;
+  color: #a56b12;
+}
+
+.workload-job-status.in_progress {
+  background: #eaf0ff;
+  color: #2864e8;
+}
+
+.workload-job-status.completed {
+  background: #e8f8ef;
+  color: #168354;
+}
+
+.workload-job-status.rejected,
+.workload-job-status.cancelled {
+  background: #ffeded;
+  color: #ad4141;
+}
+
+.workload-other-counts {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  color: #8792a4;
+  font-size: 10px;
+}
+
+.workload-empty,
+.workload-error {
+  margin: 12px 0 0;
+  font-size: 11px;
+  color: #8792a4;
+}
+
+.workload-error {
+  color: #b33e3e;
+}
+
+@media (max-width: 600px) {
+  .workload-metrics {
+    gap: 5px;
+  }
+
+  .workload-metrics strong {
+    font-size: 16px;
+  }
+}
+
+}
+

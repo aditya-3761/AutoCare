@@ -1,0 +1,13 @@
+package com.autocare.backend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class Project1AutocareApplicationTests {
+
+    @Test
+    void contextLoads() {
+    }
+
+}
